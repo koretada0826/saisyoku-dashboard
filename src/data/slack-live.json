@@ -2,9 +2,9 @@
   "source": "slack",
   "workspace": "才職CAREER",
   "channel": "admin-reservations",
-  "generatedAt": "2026-12-03T23:00:21.516Z",
+  "generatedAt": "2026-12-04T23:01:08.486Z",
   "earliestDate": "2026-09-06",
-  "latestDate": "2026-12-04",
+  "latestDate": "2026-12-05",
   "availability": {
     "lpVisitors": false,
     "lineVisitors": false,
@@ -601,6 +601,12 @@
     },
     {
       "date": "2026-12-04",
+      "registrationsCompleted": 0,
+      "consultationsBooked": 0,
+      "consultationsCompleted": 0
+    },
+    {
+      "date": "2026-12-05",
       "registrationsCompleted": 0,
       "consultationsBooked": 0,
       "consultationsCompleted": 0

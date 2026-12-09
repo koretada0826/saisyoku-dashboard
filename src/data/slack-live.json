@@ -2,9 +2,9 @@
   "source": "slack",
   "workspace": "才職CAREER",
   "channel": "admin-reservations",
-  "generatedAt": "2026-12-08T23:00:27.374Z",
-  "earliestDate": "2026-09-10",
-  "latestDate": "2026-12-09",
+  "generatedAt": "2026-12-09T23:00:25.255Z",
+  "earliestDate": "2026-09-14",
+  "latestDate": "2026-12-10",
   "availability": {
     "lpVisitors": false,
     "lineVisitors": false,
@@ -62,41 +62,9 @@
       "status": "pending",
       "completedDate": null,
       "cancelledDate": null
-    },
-    {
-      "bookingId": "slk-7",
-      "bookedDate": "2026-09-10",
-      "scheduledDate": "2026-9-14 ",
-      "status": "pending",
-      "completedDate": null,
-      "cancelledDate": null
     }
   ],
   "daily": [
-    {
-      "date": "2026-09-10",
-      "registrationsCompleted": 0,
-      "consultationsBooked": 1,
-      "consultationsCompleted": 0
-    },
-    {
-      "date": "2026-09-11",
-      "registrationsCompleted": 0,
-      "consultationsBooked": 0,
-      "consultationsCompleted": 0
-    },
-    {
-      "date": "2026-09-12",
-      "registrationsCompleted": 0,
-      "consultationsBooked": 0,
-      "consultationsCompleted": 0
-    },
-    {
-      "date": "2026-09-13",
-      "registrationsCompleted": 0,
-      "consultationsBooked": 0,
-      "consultationsCompleted": 0
-    },
     {
       "date": "2026-09-14",
       "registrationsCompleted": 1,
@@ -615,14 +583,20 @@
     },
     {
       "date": "2026-12-09",
+      "registrationsCompleted": 1,
+      "consultationsBooked": 0,
+      "consultationsCompleted": 0
+    },
+    {
+      "date": "2026-12-10",
       "registrationsCompleted": 0,
       "consultationsBooked": 0,
       "consultationsCompleted": 0
     }
   ],
   "totals": {
-    "registrations": 12,
-    "booked": 7,
+    "registrations": 13,
+    "booked": 6,
     "completed": 0
   }
 }

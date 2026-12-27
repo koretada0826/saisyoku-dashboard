@@ -2,15 +2,10 @@
   "source": "ga4",
   "available": true,
   "note": "GA4 Data API / プロパティ542041606 / LP流入=ページパス = \"/\", 登録ボタン押下=/register のsessions(日別)。",
-  "generatedAt": "2026-12-26T23:00:07.975Z",
-  "latestDate": "2026-12-26",
-  "earliestDate": "2026-09-28",
+  "generatedAt": "2026-12-27T23:00:09.013Z",
+  "latestDate": "2026-12-27",
+  "earliestDate": "2026-09-29",
   "daily": [
-    {
-      "date": "2026-09-28",
-      "lpVisitors": 5,
-      "registrationButtonClicks": 0
-    },
     {
       "date": "2026-09-29",
       "lpVisitors": 6,
@@ -445,6 +440,11 @@
       "date": "2026-12-26",
       "lpVisitors": 1,
       "registrationButtonClicks": 0
+    },
+    {
+      "date": "2026-12-27",
+      "lpVisitors": 5,
+      "registrationButtonClicks": 1
     }
   ]
 }
